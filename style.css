@@ -1,0 +1,135 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+.main {
+    display: flex;
+}
+
+.navbar {
+    background-color: rgb(69, 69, 171);
+    width: 500px;
+    height: 1250px;
+}
+
+.navbar i {
+    padding-left: 100px;
+    padding-top: 50px;
+}
+
+.navbar h2 {
+    padding-left: 93px;
+    padding-top: 14px;
+    color: white;
+}
+
+.navbar ul {
+    padding-left: 75px;
+    list-style: none;
+    padding-top: 30px;
+}
+
+.navbar li {
+    padding-top: 20px;
+
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    /* gap:5px; */
+
+}
+
+.navbar a:hover {
+    color: rgb(229, 229, 47);
+    cursor: pointer;
+}
+
+.section-1 img {
+    flex: 1;
+    width: 1320px;
+    height: 350px;
+}
+
+.section-1 h1 {
+    margin-left: 20px;
+    padding-top: 30px;
+    color: rgb(65, 65, 235);
+}
+
+.section-1 p {
+    margin-left: 20px;
+    padding-top: 30px;
+    width: 1250px;
+    text-align: justify;
+    line-height: 1.6;
+}
+
+.glass {
+    display: flex;
+    align-items: center;
+}
+
+.glass img {
+    width: 250px;
+    height: 350px;
+    padding-left: 20px;
+    padding-top: 30px;
+}
+
+.text h2 {
+    padding-left: 30px;
+    padding-top: 40px;
+    color: rgb(65, 65, 235);
+}
+
+.text p {
+    width: 1000px;
+    text-align: justify;
+    line-height: 1.6;
+    margin-left: 20px;
+}
+
+.text button {
+    background-color: rgb(22, 90, 164);
+    margin: 30px 0 0 20px;
+    padding: 10px 30px;
+    color: white;
+    box-shadow: none;
+}
+
+.text a {
+    text-decoration: none;
+    color: white;
+}
+
+
+/* ----gallery one----- */
+
+.gallery h2 {
+    padding-left: 20px;
+    padding-top: 30px;
+    color: rgb(65, 65, 235);
+}
+
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 15px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    padding-left: 20px;
+    padding-top: 30px;
+    overflow: hidden;
+
+}
+
+
+
